@@ -1478,6 +1478,7 @@ section[id], main[id] { scroll-margin-top: calc(var(--header-h) + 14px); }
 }
 
 @media (max-width: 720px) {
+  .coupon-section { padding-block: 104px 96px; }
   .tabs {
     width: 100%;
     flex-wrap: nowrap;
