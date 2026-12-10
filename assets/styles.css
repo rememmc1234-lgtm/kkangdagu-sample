@@ -138,10 +138,11 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   gap: 10px;
   font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.17em;
+  letter-spacing: 0.13em;
   color: var(--muted);
 }
 .eyebrow__line { width: 26px; height: 1px; background: currentColor; opacity: 0.6; }
+.eyebrow .num { letter-spacing: 0.01em; font-variant-numeric: tabular-nums; font-weight: 700; }
 .eyebrow--light { color: var(--mint); }
 
 .display {
@@ -255,7 +256,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   transition: background 0.2s, color 0.2s;
 }
 .demo-badge__close:hover { background: rgba(250, 244, 232, 0.1); color: var(--cream); }
-.demo-badge__close svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+.demo-badge__close svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
 .demo-badge.is-hidden { display: none; }
 
 /* ---------- header ---------- */
@@ -263,7 +264,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(11, 18, 16, 0.72);
+  background: rgba(9, 15, 13, 0.88);
   backdrop-filter: saturate(150%) blur(16px);
   -webkit-backdrop-filter: saturate(150%) blur(16px);
   border-bottom: 1px solid rgba(250, 244, 232, 0.08);
@@ -271,7 +272,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   transition: background 0.35s, border-color 0.35s, box-shadow 0.35s;
 }
 .site-header.is-scrolled {
-  background: rgba(9, 15, 13, 0.93);
+  background: rgba(7, 12, 10, 0.96);
   border-bottom-color: rgba(250, 244, 232, 0.13);
   box-shadow: 0 18px 36px -34px rgba(0, 0, 0, 0.9);
 }
@@ -1342,15 +1343,15 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .modal__head { padding-right: 38px; }
 .modal__title { font-family: var(--serif); font-size: clamp(1.36rem, 2.5vw, 1.68rem); font-weight: 700; letter-spacing: -0.03em; margin-top: 10px; line-height: 1.34; }
 .modal__title em { font-style: normal; color: var(--red-deep); }
-.modal__sub { margin-top: 8px; font-size: 0.85rem; color: var(--muted); line-height: 1.65; }
+.modal__sub { margin-top: 7px; font-size: 0.83rem; color: var(--muted); line-height: 1.6; }
 .modal__sub--center { text-align: center; margin-block: 18px; }
 
 .callcard {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  margin-top: 20px;
-  padding: 18px 20px;
+  margin-top: 15px;
+  padding: 15px 18px;
   border-radius: 16px;
   background: linear-gradient(120deg, rgba(111, 211, 190, 0.16), rgba(111, 211, 190, 0.05));
   border: 1px solid rgba(44, 139, 119, 0.24);
@@ -1358,7 +1359,7 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .callcard__label { font-size: 0.67rem; letter-spacing: 0.14em; font-weight: 700; color: var(--mint-deep); }
 .callcard__number {
   font-family: var(--serif);
-  font-size: clamp(1.45rem, 2.6vw, 1.8rem);
+  font-size: clamp(1.36rem, 2.4vw, 1.7rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -1367,8 +1368,8 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 .callcard__meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 2px; font-size: 0.76rem; color: var(--muted); }
 
 .handoff {
-  margin-top: 18px;
-  padding: 17px 17px 8px;
+  margin-top: 14px;
+  padding: 14px 16px 6px;
   border-radius: 16px;
   border: 1px solid rgba(21, 32, 27, 0.1);
   background: linear-gradient(165deg, #FFFCF5, #F5EEDF);
@@ -1387,13 +1388,13 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 }
 .handoff__badge svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .handoff__list { margin: 8px 0 0; padding: 0; list-style: none; }
-.handoff__list li { padding: 11px 0; border-top: 1px solid rgba(21, 32, 27, 0.08); }
+.handoff__list li { padding: 9px 0; border-top: 1px solid rgba(21, 32, 27, 0.08); }
 .handoff__list li:first-child { border-top: 0; padding-top: 4px; }
-.handoff__list strong { display: block; font-size: 0.86rem; font-weight: 700; letter-spacing: -0.01em; }
-.handoff__list span { display: block; margin-top: 3px; font-size: 0.78rem; line-height: 1.65; color: var(--muted); }
-.handoff__actions { margin-top: 18px; display: flex; flex-direction: column; gap: 9px; }
+.handoff__list strong { display: block; font-size: 0.845rem; font-weight: 700; letter-spacing: -0.01em; }
+.handoff__list span { display: block; margin-top: 2px; font-size: 0.765rem; line-height: 1.6; color: var(--muted); }
+.handoff__actions { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
 .handoff__actions .btn { justify-content: center; }
-.reserve-note { margin-top: 13px; font-size: 0.71rem; color: var(--muted); text-align: center; line-height: 1.6; }
+.reserve-note { margin-top: 10px; font-size: 0.71rem; color: var(--muted); text-align: center; line-height: 1.6; }
 
 /* coupon modal */
 .coupon--modal { margin-top: 20px; cursor: default; --notch: var(--card); transform: none !important; }
