@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>깡다구소주방 | 양정역 3번 출구, 모든 일이 술술술</title>
+<meta name="description" content="양정역 3번 출구 도보 2분. 양정시장 골목의 조용한 소주방, 깡다구소주방. 불고기버섯전골·닭갈비·두루치기·쭈꾸미볶음, 술과 음료는 셀프 냉장고. 월~토 17:00~01:00, 일요일 휴무." />
+<meta name="theme-color" content="#0C1210" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="깡다구소주방 · 양정역 3번 출구" />
+<meta property="og:description" content="양정시장 골목, 조용히 한잔하기 좋은 소주방. 모든 일이 술술술." />
+<meta property="og:image" content="https://rememmc1234-lgtm.github.io/kkangdagu-sample/assets/hero-dakbal.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C1210'/%3E%3Cpath d='M26 9h12v10l5 7v23a6 6 0 0 1-6 6H27a6 6 0 0 1-6-6V26l5-7z' fill='%236FD3BE'/%3E%3Crect x='23' y='33' width='18' height='12' rx='2' fill='%23E0432F'/%3E%3C/svg%3E" />
+<link rel="preload" href="assets/fonts/Pretendard-subset.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/GowunBatang-subset.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/styles.css" />
+<noscript><style>[data-reveal]{opacity:1 !important;transform:none !important}.tab__ink{display:none}</style></noscript>
+</head>
+<body>
+
+<!-- 시연용 안내 배지 -->
+<div class="demo-badge" id="demoBadge" role="note">
+  <span class="demo-badge__dot" aria-hidden="true"></span>
+  <p><strong>사장님 시연용 샘플 페이지</strong>입니다 · 예약·문의 전화는 <em>매장 번호</em>로, 길찾기는 <em>네이버 플레이스</em>로 실제 연결됩니다.</p>
+  <button class="demo-badge__close" id="demoBadgeClose" type="button" aria-label="안내 닫기">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="깡다구소주방 홈으로">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32">
+          <path d="M13 3h6v4.6l2.4 3.4v14.4c0 1.7-1.3 3-3 3h-4.8c-1.7 0-3-1.3-3-3V11L13 7.6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M11 17.5h10" stroke="currentColor" stroke-width="1.7"/>
+          <circle cx="16" cy="13.2" r="1.3" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">깡다구소주방</span>
+        <span class="brand__sub">양정 · SINCE 2021</span>
+      </span>
+    </a>
+
+    <nav class="nav-desktop" aria-label="주요 메뉴">
+      <a href="#signature">오늘의 안주</a>
+      <a href="#menu">메뉴판</a>
+      <a href="#self">셀프 냉장고</a>
+      <a href="#coupon">단골 쿠폰</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="status-pill" data-status-pill hidden>
+        <span class="status-pill__dot" data-status-dot></span>
+        <span data-status-text>영업 중</span>
+      </span>
+      <a class="btn btn--mint btn--sm" href="tel:07075761001">
+        <svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 3.7-2 1.6a12 12 0 0 0 5.9 5.9l1.6-2 3.7 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>
+        전화
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <a href="#signature">오늘의 안주</a>
+    <a href="#menu">메뉴판</a>
+    <a href="#self">셀프 냉장고</a>
+    <a href="#coupon">단골 쿠폰</a>
+    <a href="#visit">매장 안내 · 오시는 길</a>
+    <div class="mobile-nav__foot">
+      <button class="btn btn--mint btn--block" type="button" data-open="visit" data-close-nav>예약 · 문의 안내</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__bottle" aria-hidden="true">
+      <svg viewBox="0 0 220 320" fill="none">
+        <g stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M92 16h36v30l16 26v208c0 14-11 24-24 24h-20c-13 0-24-10-24-24V72l16-26z"/>
+          <path d="M92 70h36"/>
+          <rect x="74" y="146" width="72" height="96" rx="8"/>
+          <path d="M88 176h44M88 192h44M88 208h26"/>
+          <path d="M132 110c14 4 22 12 22 22"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>양정역 3번 출구 · 178m</p>
+        <h1 class="hero__title">
+          모든 일이<br />
+          <span class="hero__title-hl">술술술</span><span class="hero__stamp" aria-label="복">福</span>
+        </h1>
+        <p class="hero__lede">
+          양정시장 골목, 문을 열면 조용한 테이블 다섯.<br />
+          오늘 하루 수고한 사람이 앉기 좋은 자리를 차립니다.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--red btn--lg" href="tel:07075761001">
+            전화로 자리 묻기
+            <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--outline btn--light btn--lg" href="#menu">메뉴판 보기</a>
+        </div>
+
+        <ul class="hero__facts">
+          <li><span class="dot-live" data-status-dot-lg></span><span data-status-long>오늘 17:00 오픈</span></li>
+          <li>라스트오더 <b>00:00</b></li>
+          <li>일요일 <b>휴무</b></li>
+        </ul>
+      </div>
+
+      <figure class="hero__media" data-reveal>
+        <div class="hero__frame">
+          <img src="assets/hero-dakbal.jpg" width="1200" height="1500"
+               srcset="assets/hero-dakbal-800.jpg 800w, assets/hero-dakbal.jpg 1200w"
+               sizes="(max-width: 960px) 92vw, 46vw"
+               alt="검은 뚝배기에 담겨 나온 매콤한 무뼈닭발, 깨와 홍고추를 올린 모습" fetchpriority="high" />
+          <div class="hero__tag">
+            <span class="hero__tag-label">오늘의 안주</span>
+            <span class="hero__tag-value">닭발 · <b>15,000</b>원</span>
+          </div>
+          <span class="hero__sticker">불향 가득</span>
+        </div>
+      </figure>
+    </div>
+
+    <div class="hero__strip">
+      <div class="container strip-inner">
+        <div class="strip-item">
+          <span class="strip-item__k">영업시간</span>
+          <span class="strip-item__v">월–토 17:00 – 01:00</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">휴무</span>
+          <span class="strip-item__v">매주 일요일</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">위치</span>
+          <span class="strip-item__v">부산진구 중앙대로909번길 37</span>
+        </div>
+        <div class="strip-item">
+          <span class="strip-item__k">주차</span>
+          <span class="strip-item__v">매장 주차 불가 · 인근 공영주차장</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <section class="section section--cream" id="signature">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>TODAY'S ANJU</p>
+          <h2 class="display">술이 술술,<br />안주는 든든하게</h2>
+        </div>
+        <p class="section-head__aside">자리 잡으면 두부김치와 오이쌈장이<br />먼저 올라갑니다. 그다음 한 접시.</p>
+      </div>
+
+      <div class="split">
+        <figure class="split__media zoom-media" data-reveal>
+          <img src="assets/signature-jjukkumi.jpg" width="1200" height="900"
+               srcset="assets/signature-jjukkumi-800.jpg 800w, assets/signature-jjukkumi.jpg 1200w"
+               sizes="(max-width: 960px) 92vw, 48vw"
+               alt="검은 팬에 양념이 배어 볶아진 쭈꾸미볶음과 곁들임 두부김치" loading="lazy" />
+          <figcaption class="split__caption">쭈꾸미볶음 <b>15,000원</b></figcaption>
+        </figure>
+
+        <div class="split__body" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__line"></span>RECOMMENDED 6</p>
+          <h3 class="display display--sm">추천 안주 여섯 가지</h3>
+          <p class="lede">
+            전골 하나에 술 한 병, 그게 이 집의 기본값입니다.
+            양이 넉넉해 둘이서 두 접시면 충분하고, 여럿이면 전골을 가운데 두고 나눠 드시면 됩니다.
+          </p>
+
+          <ul class="pick-list">
+            <li>
+              <span class="pick-list__name">불고기버섯전골</span>
+              <span class="pick-list__tag">대표</span>
+              <span class="pick-list__price">25,000</span>
+            </li>
+            <li>
+              <span class="pick-list__name">닭갈비</span>
+              <span class="pick-list__tag">불향</span>
+              <span class="pick-list__price">15,000</span>
+            </li>
+            <li>
+              <span class="pick-list__name">두루치기</span>
+              <span class="pick-list__price">15,000</span>
+            </li>
+            <li>
+              <span class="pick-list__name">쭈꾸미볶음</span>
+              <span class="pick-list__price">15,000</span>
+            </li>
+            <li>
+              <span class="pick-list__name">알탕</span>
+              <span class="pick-list__price">15,000</span>
+            </li>
+            <li>
+              <span class="pick-list__name">무뼈닭발</span>
+              <span class="pick-list__price">15,000</span>
+            </li>
+          </ul>
+          <p class="fineprint">추천 구성과 가격은 매장 기준(2026.11.19)이며, 계절·재료에 따라 달라질 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="duo">
+        <article class="duo__card" data-reveal>
+          <div class="duo__media zoom-media">
+            <img src="assets/menu-eggroll.jpg" width="1200" height="1500"
+                 srcset="assets/menu-eggroll-800.jpg 800w, assets/menu-eggroll.jpg 1200w"
+                 sizes="(max-width: 720px) 92vw, 30vw" alt="두툼하게 말아 썬 계란말이 단면" loading="lazy" />
+          </div>
+          <div class="duo__body">
+            <h4>계란말이</h4>
+            <p>두툼하게 말아 썰어 내는 기본 안주. 매운 안주 사이에 한 점 두면 입이 편해집니다.</p>
+            <span class="duo__price">10,000원</span>
+          </div>
+        </article>
+
+        <article class="duo__card" data-reveal>
+          <div class="duo__media zoom-media">
+            <img src="assets/mood-cheers.jpg" width="1200" height="1500"
+                 srcset="assets/mood-cheers-800.jpg 800w, assets/mood-cheers.jpg 1200w"
+                 sizes="(max-width: 720px) 92vw, 30vw" alt="계란말이와 함께 맥주잔을 마주치는 손" loading="lazy" />
+          </div>
+          <div class="duo__body">
+            <h4>짠, 하는 한 잔</h4>
+            <p>소주도 맥주도 냉장고에서 직접. 잔에 따라 천천히 시작하세요.</p>
+            <span class="duo__price">소주 4,500원 · 맥주 5,000원</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section section--chalk" id="menu">
+    <div class="chalk__texture" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head section-head--chalk">
+        <div>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>MENU</p>
+          <h2 class="display display--light">깡다구 메뉴판</h2>
+        </div>
+        <p class="section-head__aside section-head__aside--light">
+          2026년 11월 19일 기준 · 25가지<br />가격은 매장 사정에 따라 달라질 수 있습니다.
+        </p>
+      </div>
+
+      <div class="tabs tabs--chalk" role="tablist" aria-label="메뉴 분류">
+        <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">전체</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="pot">전골 · 찌개</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="stir">볶음 · 무침</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="pan">전 · 튀김</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="dry">마른안주</button>
+        <button class="tab" role="tab" aria-selected="false" data-filter="drink">주류</button>
+        <span class="tab__ink" aria-hidden="true"></span>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <div class="menu-group" data-cat="pot">
+          <h3 class="menu-group__title"><span>01</span> 전골 · 찌개</h3>
+          <ul class="menu-list">
+            <li class="menu-item menu-item--hero">
+              <div class="menu-item__main">
+                <span class="menu-item__name">불고기버섯전골 <span class="badge badge--mint">대표</span></span>
+                <span class="menu-item__desc">버섯과 채소를 가득, 자리에서 끓여 내는 전골</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">25,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">알탕</span>
+                <span class="menu-item__desc">칼칼하게 끓여 낸 알탕</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">부대찌개</span>
+                <span class="menu-item__desc">햄과 소시지, 라면사리까지 넣은 얼큰한 냄비</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">오뎅탕</span>
+                <span class="menu-item__desc">어묵을 넉넉히 넣은 맑은 국물</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">매운오뎅탕</span>
+                <span class="menu-item__desc">칼칼한 국물에 어묵 한가득</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-cat="stir">
+          <h3 class="menu-group__title"><span>02</span> 볶음 · 무침</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">닭갈비</span>
+                <span class="menu-item__desc">불향 가득, 밥을 부르는 양념</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">두루치기</span>
+                <span class="menu-item__desc">돼지고기와 채소를 볶아 낸 집밥 스타일</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">쭈꾸미볶음</span>
+                <span class="menu-item__desc">통통한 쭈꾸미와 진한 양념</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">무뼈닭발</span>
+                <span class="menu-item__desc">뼈 없이 매콤쫀득하게 볶아 낸 닭발</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">닭강정</span>
+                <span class="menu-item__desc">달콤매콤하게 버무린 한 접시</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">오징어무침</span>
+                <span class="menu-item__desc">새콤달콤하게 무쳐 낸 오징어</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">골뱅이소면</span>
+                <span class="menu-item__desc">새콤한 양념에 소면을 곁들여</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">삼겹살소면</span>
+                <span class="menu-item__desc">고소한 삼겹살과 소면 한 그릇</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">15,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-cat="pan">
+          <h3 class="menu-group__title"><span>03</span> 전 · 튀김</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">정구지김치전</span>
+                <span class="menu-item__desc">부추를 넣어 부쳐 낸 김치전</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">계란말이</span>
+                <span class="menu-item__desc">두툼하게 말아 낸 기본 안주</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">10,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">어묵육전</span>
+                <span class="menu-item__desc">어묵과 고기를 부쳐 낸 전</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">10,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">돈까스</span>
+                <span class="menu-item__desc">술안주로도 든든한 한 접시</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">군만두</span>
+                <span class="menu-item__desc">바삭하게 튀겨 낸 군만두</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">6,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">라면</span>
+                <span class="menu-item__desc">매운 안주 뒤에 생각나는 한 그릇</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">4,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group" data-cat="dry">
+          <h3 class="menu-group__title"><span>04</span> 마른안주 · 계절</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">두부김치 <span class="badge badge--red">기본찬</span></span>
+                <span class="menu-item__desc">기본 상차림으로도 나가는 단골 안주</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">13,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">노가리</span>
+                <span class="menu-item__desc">천천히 씹을수록 고소한 마른안주</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">12,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">마른안주</span>
+                <span class="menu-item__desc">그날 준비한 마른안주</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">10,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">과메기 소 <span class="badge badge--mint">겨울</span></span>
+                <span class="menu-item__desc">겨울에만 나오는 과메기</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">30,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">과메기 대</span>
+                <span class="menu-item__desc">여럿이 김에 싸 먹기 좋은 사이즈</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">40,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main">
+                <span class="menu-item__name">요구르트샤베트</span>
+                <span class="menu-item__desc">매운맛 끝에 시원하게, 디저트로</span>
+              </div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">7,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-group menu-group--drink" data-cat="drink">
+          <h3 class="menu-group__title"><span>05</span> 주류 · 음료 <em class="menu-group__note">냉장고에서 셀프</em></h3>
+          <ul class="menu-list menu-list--drink">
+            <li class="menu-item">
+              <div class="menu-item__main"><span class="menu-item__name">소주</span></div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">4,500<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main"><span class="menu-item__name">맥주</span></div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">5,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main"><span class="menu-item__name">막걸리</span></div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">4,000<span>원</span></span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item__main"><span class="menu-item__name">음료</span></div>
+              <span class="menu-item__dots" aria-hidden="true"></span>
+              <span class="menu-item__price">2,000<span>원</span></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="chalk__note">주류 가격은 매장 칠판 기준입니다. 없는 술은 그날그날 다릅니다 — 냉장고를 열어 보세요.</p>
+    </div>
+  </section>
+
+  <!-- SELF FRIDGE -->
+  <section class="section section--cream self" id="self">
+    <div class="container self__grid">
+      <div class="self__body" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__line"></span>SELF &amp; SIMPLE</p>
+        <h2 class="display">술과 음료는<br />셀프입니다</h2>
+        <p class="lede">
+          자리에서 주문하지 않아도 됩니다. 냉장고를 열어 원하는 술을 직접 꺼내 오세요.
+          참이슬, 테라, 카스, 부산 15.7%, 좋은데이까지 — 그날 들어온 술이 냉장고에 있습니다.
+        </p>
+
+        <ul class="drink-chips">
+          <li><span>소주</span><b>4,500</b></li>
+          <li><span>맥주</span><b>5,000</b></li>
+          <li><span>막걸리</span><b>4,000</b></li>
+          <li><span>음료</span><b>2,000</b></li>
+        </ul>
+
+        <div class="self__note">
+          <span class="self__note-mark" aria-hidden="true">!</span>
+          <p>안주는 주문받아 조리합니다. 술만 먼저 꺼내 두고 천천히 고르셔도 괜찮아요.</p>
+        </div>
+      </div>
+
+      <figure class="self__media" data-reveal>
+        <div class="self__frame zoom-media">
+          <img src="assets/self-fridge.jpg" width="1200" height="1500"
+               srcset="assets/self-fridge-800.jpg 800w, assets/self-fridge.jpg 1200w"
+               sizes="(max-width: 960px) 92vw, 40vw"
+               alt="깡다구소주방 셀프 냉장고에 진열된 소주와 맥주" loading="lazy" />
+        </div>
+        <span class="self__sticker">SELF</span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SPACE -->
+  <section class="section section--ivory space" id="space">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>THE SPACE</p>
+          <h2 class="display">조용한 테이블 다섯,<br />스무 명까지</h2>
+        </div>
+        <p class="section-head__aside">시끄러운 데가 부담스러운 날,<br />양정시장 골목으로 살짝 들어오세요.</p>
+      </div>
+
+      <figure class="space__frame zoom-media" data-reveal>
+        <img src="assets/space-mural.jpg" width="1200" height="640"
+             srcset="assets/space-mural-800.jpg 800w, assets/space-mural.jpg 1200w"
+             sizes="92vw"
+             alt="깡다구소주방 벽면의 소주병 그림과 '모든 일이 술술술 福' 글씨" loading="lazy" />
+        <figcaption class="space__caption">벽에 써 둔 그 한마디</figcaption>
+      </figure>
+
+      <div class="space__grid">
+        <ul class="space__points">
+          <li data-reveal>
+            <span class="space__num">01</span>
+            <strong>양정역 3번 출구 178m</strong>
+            <p>시장 골목으로 살짝 들어오면 민트색 간판이 보입니다.</p>
+          </li>
+          <li data-reveal>
+            <span class="space__num">02</span>
+            <strong>단체석 · 20명 이하</strong>
+            <p>팀 회식, 오랜 친구 모임. 인원과 시간을 미리 말씀 주세요.</p>
+          </li>
+          <li data-reveal>
+            <span class="space__num">03</span>
+            <strong>무선 인터넷 · 주차 불가</strong>
+            <p>와이파이는 있습니다. 차는 인근 공영주차장에 세워 주세요.</p>
+          </li>
+        </ul>
+
+        <div class="space__gallery">
+          <figure class="space__thumb zoom-media" data-reveal>
+            <img src="assets/space-exterior.jpg" width="1200" height="900"
+                 srcset="assets/space-exterior-800.jpg 800w, assets/space-exterior.jpg 1200w"
+                 sizes="(max-width: 720px) 44vw, 20vw" alt="밤에 본 깡다구소주방 외관과 민트색 간판" loading="lazy" />
+            <figcaption>외관</figcaption>
+          </figure>
+          <figure class="space__thumb zoom-media" data-reveal>
+            <img src="assets/mood-neon.jpg" width="1200" height="1200"
+                 srcset="assets/mood-neon-800.jpg 800w, assets/mood-neon.jpg 1200w"
+                 sizes="(max-width: 720px) 44vw, 20vw" alt="창가의 별 모양 네온사인과 그로밋 인형 키링" loading="lazy" />
+            <figcaption>창가</figcaption>
+          </figure>
+          <figure class="space__thumb zoom-media" data-reveal>
+            <img src="assets/mood-postcards.jpg" width="1200" height="900"
+                 srcset="assets/mood-postcards-800.jpg 800w, assets/mood-postcards.jpg 1200w"
+                 sizes="(max-width: 720px) 44vw, 20vw" alt="벽에 붙은 한국화 엽서들" loading="lazy" />
+            <figcaption>벽 그림</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <blockquote class="owner-quote" data-reveal>
+        <p>“조용하니 한잔 하기 좋은 곳입니다.”</p>
+        <cite>— 깡다구소주방 사장님</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- COUPON -->
+  <section class="section section--red coupon-section" id="coupon">
+    <div class="coupon-section__glow" aria-hidden="true"></div>
+    <div class="container coupon-wrap">
+      <div class="coupon-copy" data-reveal>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>FOR OUR REGULARS</p>
+        <h2 class="display display--light">두 번째 방문엔,<br />한 접시 더</h2>
+        <p class="lede lede--light">
+          첫 방문이든, 벌써 몇 번째든. 계산 전에 이 화면을 보여주시면
+          한 접시를 서비스로 드립니다. 매장에서 문구를 바꿔 계속 쓰실 수 있는 쿠폰입니다.
+        </p>
+        <p class="fineprint fineprint--light">방문 1회 1테이블 1매 · 다른 할인과 중복 불가 · 시연용 예시 문구</p>
+      </div>
+
+      <div class="coupon-stage" data-reveal>
+        <div class="coupon" id="couponCard" role="button" tabindex="0" aria-label="쿠폰 자세히 보기">
+          <div class="coupon__left">
+            <span class="coupon__eyebrow">KKANGDAGU · YANGJEONG</span>
+            <span class="coupon__title">첫 방문 · 단골 감사 쿠폰</span>
+            <span class="coupon__gift" id="couponGift">계란말이 1개 서비스</span>
+            <span class="coupon__hint">이 화면을 직원분께 보여주세요</span>
+          </div>
+          <div class="coupon__right">
+            <span class="coupon__seal">1<span>회</span></span>
+            <span class="coupon__stamp">SERVICE</span>
+          </div>
+          <span class="coupon__notch coupon__notch--top" aria-hidden="true"></span>
+          <span class="coupon__notch coupon__notch--bottom" aria-hidden="true"></span>
+        </div>
+
+        <div class="coupon-owner">
+          <span class="coupon-owner__label">사장님 미리보기 · 쿠폰 문구 (눌러서 바꿔 보세요)</span>
+          <div class="coupon-owner__options" role="group" aria-label="쿠폰 혜택 선택">
+            <button class="pill is-active" type="button" data-coupon="계란말이 1개 서비스">계란말이</button>
+            <button class="pill" type="button" data-coupon="군만두 1접시 서비스">군만두</button>
+            <button class="pill" type="button" data-coupon="요구르트샤베트 1개 서비스">샤베트</button>
+            <button class="pill" type="button" data-coupon="소주 1병 서비스 (4인 이상)">소주 1병</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section section--night visit" id="visit">
+    <div class="container visit-grid">
+      <div class="visit-info" data-reveal>
+        <p class="eyebrow eyebrow--light"><span class="eyebrow__line"></span>RESERVATION · VISIT</p>
+        <h2 class="display display--light">예약은<br />전화 한 통이면 됩니다</h2>
+        <p class="lede lede--light">
+          이 페이지는 예약을 따로 받지 않습니다. 전화 주시면 자리와 시간을 바로 확인해 드립니다.
+          예약은 전화 한 곳에서만 받으니, 장부가 둘로 나뉘지 않습니다.
+        </p>
+
+        <a class="phonecard" href="tel:07075761001">
+          <span class="phonecard__label">매장 전화</span>
+          <span class="phonecard__number">070-7576-1001</span>
+          <span class="phonecard__cta">눌러서 바로 걸기
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+
+        <div class="visit-actions">
+          <button class="btn btn--mint btn--lg" type="button" data-open="visit">예약 · 문의 안내</button>
+          <button class="btn btn--outline btn--light btn--lg" type="button" data-copy-phone>번호 복사</button>
+        </div>
+
+        <dl class="info-list info-list--night">
+          <div>
+            <dt>주소</dt>
+            <dd>부산 부산진구 중앙대로909번길 37, 1층 <span class="muted">(양정동 389-17)</span></dd>
+          </div>
+          <div>
+            <dt>영업시간</dt>
+            <dd>월–토 17:00 – 다음 날 01:00 <span class="muted">(라스트오더 00:00)</span></dd>
+          </div>
+          <div>
+            <dt>휴무</dt>
+            <dd>매주 일요일 정기휴무</dd>
+          </div>
+          <div>
+            <dt>예약</dt>
+            <dd>전화 예약 · 단체석 20명 이하</dd>
+          </div>
+          <div>
+            <dt>주차</dt>
+            <dd>매장 주차 불가 <span class="muted">· 인근 공영주차장 이용</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="visit-map" data-reveal>
+        <a class="map-card" href="https://map.naver.com/p/entry/place/2034520861" target="_blank" rel="noopener" aria-label="네이버 지도에서 깡다구소주방 위치 열기">
+          <span class="map-card__grid" aria-hidden="true"></span>
+          <span class="map-card__pin" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          </span>
+          <span class="map-card__label">
+            <strong>깡다구소주방</strong>
+            <span>중앙대로909번길 37, 1층</span>
+          </span>
+          <span class="map-card__station">양정역 3번 출구 · 178m</span>
+          <span class="map-card__go">네이버 지도로 보기 →</span>
+        </a>
+        <p class="visit-map__hint">플레이스 리뷰 89개 · 사진 · 메뉴는 네이버에서도 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand__name">깡다구소주방</span>
+      <span class="brand__sub">YANGJEONG · BUSAN</span>
+    </div>
+    <div class="footer-meta">
+      <p>부산 부산진구 중앙대로909번길 37, 1층</p>
+      <p>월–토 17:00 – 01:00 · 라스트오더 00:00 · 일요일 휴무</p>
+      <p>070-7576-1001</p>
+    </div>
+    <p class="footer-note">
+      본 페이지는 <b>사장님 시연용 샘플</b>입니다. <b>전화</b>는 매장 번호로, <b>길찾기</b>는 네이버 플레이스로 실제 연결되어 있으며,
+      메뉴·가격·사진·문구는 매장에 맞게 수정해 드립니다.
+    </p>
+  </div>
+</footer>
+
+<!-- 모바일 고정 액션바 -->
+<div class="actionbar" aria-label="빠른 메뉴">
+  <a class="actionbar__item" href="tel:07075761001">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 3.7-2 1.6a12 12 0 0 0 5.9 5.9l1.6-2 3.7 1.5v3a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg>
+    <span>전화</span>
+  </a>
+  <a class="actionbar__item" href="https://map.naver.com/p/entry/place/2034520861" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    <span>길찾기</span>
+  </a>
+  <button class="actionbar__item" type="button" data-open="coupon">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg>
+    <span>쿠폰</span>
+  </button>
+  <button class="actionbar__item actionbar__item--primary" type="button" data-open="visit">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3.2v3.4M16 3.2v3.4"/><path d="M8.6 14.4l2.2 2.2 4-4.4"/></svg>
+    <span>예약</span>
+  </button>
+</div>
+
+<!-- ============ 예약 · 문의 시트 (전화 연결) ============ -->
+<div class="modal" id="visitModal" role="dialog" aria-modal="true" aria-labelledby="visitTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--visit">
+    <button class="modal__close" type="button" aria-label="닫기" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <div class="modal__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>RESERVATION</p>
+      <h2 class="modal__title" id="visitTitle">예약은 <em>매장 전화</em>로<br />받고 있습니다</h2>
+      <p class="modal__sub">이 페이지는 예약 폼을 따로 만들지 않았습니다. 전화 한 통이면 자리·시간이 바로 정리되고, 예약 장부도 하나로 유지됩니다.</p>
+    </div>
+
+    <a class="callcard" href="tel:07075761001">
+      <span class="callcard__label">매장 전화 · 바로 연결</span>
+      <span class="callcard__number">070-7576-1001</span>
+      <span class="callcard__meta">
+        <span>월–토 17:00 – 01:00</span>
+        <span>라스트오더 00:00</span>
+      </span>
+    </a>
+
+    <div class="handoff">
+      <p class="handoff__badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
+        이중 예약 없음 · 예약 장부는 하나
+      </p>
+      <ul class="handoff__list">
+        <li>
+          <strong>전화 = 매장 장부</strong>
+          <span>말씀하신 날짜·시간·인원이 그대로 예약 현황에 들어갑니다.</span>
+        </li>
+        <li>
+          <strong>단체는 미리</strong>
+          <span>단체석은 20명 이하입니다. 인원과 시간을 먼저 알려 주세요.</span>
+        </li>
+        <li>
+          <strong>일요일은 쉽니다</strong>
+          <span>매주 일요일은 정기휴무입니다. 그 밖의 날은 17시에 문을 엽니다.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="handoff__actions">
+      <a class="btn btn--red btn--block btn--lg" href="tel:07075761001">
+        전화 걸기 · 070-7576-1001
+        <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="btn btn--outline btn--block" type="button" data-copy-phone>번호 복사하기</button>
+      <a class="btn btn--ghost btn--block" href="https://map.naver.com/p/entry/place/2034520861" target="_blank" rel="noopener">네이버 플레이스에서 보기</a>
+    </div>
+
+    <p class="reserve-note">네이버 예약 연동이 없는 매장이라, 예약 버튼은 전화로만 이어집니다.</p>
+  </div>
+</div>
+
+<!-- ============ 쿠폰 모달 ============ -->
+<div class="modal" id="couponModal" role="dialog" aria-modal="true" aria-labelledby="couponTitle" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel modal__panel--coupon">
+    <button class="modal__close" type="button" aria-label="닫기" data-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="modal__head">
+      <p class="eyebrow"><span class="eyebrow__line"></span>COUPON</p>
+      <h2 class="modal__title" id="couponTitle">단골 감사 쿠폰</h2>
+    </div>
+
+    <div class="coupon coupon--modal">
+      <div class="coupon__left">
+        <span class="coupon__eyebrow">KKANGDAGU · YANGJEONG</span>
+        <span class="coupon__title">첫 방문 · 단골 감사 쿠폰</span>
+        <span class="coupon__gift" id="couponGiftModal">계란말이 1개 서비스</span>
+        <span class="coupon__hint">이 화면을 직원분께 보여주세요</span>
+      </div>
+      <div class="coupon__right">
+        <span class="coupon__seal">1<span>회</span></span>
+        <span class="coupon__stamp">SERVICE</span>
+      </div>
+      <span class="coupon__notch coupon__notch--top" aria-hidden="true"></span>
+      <span class="coupon__notch coupon__notch--bottom" aria-hidden="true"></span>
+    </div>
+
+    <p class="modal__sub modal__sub--center">화면 밝기를 최대로 올리면 계산대에서 더 잘 보입니다.</p>
+    <button class="btn btn--ink btn--block" type="button" data-close>확인</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
